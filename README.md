@@ -1,4 +1,3 @@
-[LAPORAN PROGRES TUGAS BESAR.docx](https://github.com/user-attachments/files/35391781/LAPORAN.PROGRES.TUGAS.BESAR.docx)# Tugas Besar / UAS Pemrograman Berorientasi Objek (INF2516)
 **Tema Proyek:** Sistem Pemesanan & Manifest E-Ticket Event Konser
 # KARTU-Karcis-Automated-Rapid-Tiket-Utility
 Kelompok 3
