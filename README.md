@@ -1,4 +1,4 @@
-# Tugas Besar / UAS Pemrograman Berorientasi Objek (INF2516)
+[LAPORAN PROGRES TUGAS BESAR.docx](https://github.com/user-attachments/files/35391781/LAPORAN.PROGRES.TUGAS.BESAR.docx)# Tugas Besar / UAS Pemrograman Berorientasi Objek (INF2516)
 **Tema Proyek:** Sistem Pemesanan & Manifest E-Ticket Event Konser
 # KARTU-Karcis-Automated-Rapid-Tiket-Utility
 Kelompok 3
@@ -10,3 +10,6 @@ Kelompok 3
 
 # UML
 <img width="1466" height="978" alt="WhatsApp Image 2026-11-11 at 12 31 31" src="https://github.com/user-attachments/assets/c5edfd89-d132-420b-ab3d-6fed9ffed842" />
+
+LAPORAN WEEK 1
+[LAPORAN PROGRES TUGAS BESAR.docx](https://github.com/user-attachments/files/35391791/LAPORAN.PROGRES.TUGAS.BESAR.docx)
