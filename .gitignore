@@ -1,0 +1,17 @@
+# Python Virtual Environment & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Exported runtime artifacts
+E-Ticket_*.png
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
